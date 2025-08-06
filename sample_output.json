@@ -1,0 +1,14 @@
+{
+  "allocations": [
+    {
+      "id": "A1",
+      "assignedDiscount": 10000.0,
+      "justification": "High performance and long-term contribution and strong target achievement and high workload"
+    },
+    {
+      "id": "A2",
+      "assignedDiscount": 0.0,
+      "justification": "average contribution"
+    }
+  ]
+}
